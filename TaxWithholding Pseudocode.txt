@@ -1,0 +1,32 @@
+Program:  TaxWithholding.java
+Student:  Anita Rashidian
+Course:   CSC 320 - Programming I
+Purpose:  Prints a fictional person's weekly income, tax rate and weekly withholding
+
+          
+PSEUDOCODE
+
+
+START
+  PRINT "Enter your weekly income: $"
+  READ weeklyIncome
+  
+  If weeklyIncome < 500 THEN
+  	SET taxRate to 0.10
+  	
+  ELSE IF weeklyIncome < 1500 THEN
+  	SET taxRate to 0.15
+  	
+  ELSE IF weeklyIncome < 2500 THEN
+  	SET taxRate to 0.20
+  	
+  ELSE 
+  	SET taxRate to 0.30
+  END IF
+  
+  SET withholding TO weeklyIncome * taxRate
+  
+  PRINT ("Weekly Income: $" + weeklyIncome)
+  PRINT ("Tax Rate: " + (taxRate * 100) + "%")
+  PRINT ("Weekly withholding: $" + withholding)
+END
